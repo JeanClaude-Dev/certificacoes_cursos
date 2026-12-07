@@ -97,6 +97,9 @@ Este repositório reúne certificados, comprovantes de participação e conquist
       <a href="certificacoes/certificado.png"><img src="certificacoes/certificado.png" width="280" alt="Certificado React JS, a biblioteca do Facebook"></a><br>
       <strong>React JS — EuProgramador</strong>
     </td>
-    <td width="50%"></td>
+    <td align="center" width="50%">
+      <a href="certificacoes/certificacao_hastag.jpg"><img src="certificacoes/certificacao_hastag.jpg" width="280" alt="Certificado Hashtag Treinamentos: Intensivo de Power BI"></a><br>
+      <strong>Hashtag Treinamentos — Intensivo de Power BI</strong>
+    </td>
   </tr>
 </table>
